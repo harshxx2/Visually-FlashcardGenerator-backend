@@ -68,3 +68,6 @@ models/
 *.h5
 *.pkl
 *.joblib
+# User uploads
+uploaded_files/
+
